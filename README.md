@@ -1,6 +1,6 @@
 # AIStackPolicyKit — a routing policy engine for multi-provider AI stacks on iOS
 
-Companion demo for the article: **(added after publish — see below)**
+Companion demo for the article: **[Claude and Gemini Now Plug Into Apple's Foundation Models. The Swap Is One Line. The Decision Isn't.](https://medium.com/p/8fd0910a0be9)**
 
 Apple's Foundation Models framework now accepts any LLM backend — Apple's on-device
 model, Private Cloud Compute, or third-party providers like Claude and Gemini plugged
